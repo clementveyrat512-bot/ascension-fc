@@ -1,0 +1,19 @@
+{
+  "$schema": "https://rork.com/schema/rork.json",
+  "apps": [
+    {
+      "name": "Pitch to Pro",
+      "path": "ios-pitch-to-pro",
+      "framework": "swift",
+      "settings": {
+        "displayName": "Ascension FC",
+        "swiftSibling": false
+      }
+    },
+    {
+      "name": "Ascension FC Support",
+      "path": "web-ascension-fc-support",
+      "framework": "web"
+    }
+  ]
+}
